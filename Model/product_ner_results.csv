@@ -1,0 +1,22 @@
+Sentence,Entity_Group,Word,Score
+Sundar Pichai visited the Google office in Hyderabad.,PER,Sundar Pichai,0.9827
+Sundar Pichai visited the Google office in Hyderabad.,ORG,Google,0.9959
+Sundar Pichai visited the Google office in Hyderabad.,LOC,Hyderabad,0.9986
+Ratan Tata launched a new project in Mumbai.,PER,Ratan Tata,0.9086
+Ratan Tata launched a new project in Mumbai.,LOC,Mumbai,0.9992
+Narendra Modi met Microsoft CEO Satya Nadella in New Delhi.,PER,Na,0.9994
+Narendra Modi met Microsoft CEO Satya Nadella in New Delhi.,PER,##rendra Modi,0.8086
+Narendra Modi met Microsoft CEO Satya Nadella in New Delhi.,ORG,Microsoft,0.9982
+Narendra Modi met Microsoft CEO Satya Nadella in New Delhi.,PER,Sa,0.9997
+Narendra Modi met Microsoft CEO Satya Nadella in New Delhi.,PER,##ty,0.9036
+Narendra Modi met Microsoft CEO Satya Nadella in New Delhi.,PER,##a Nadella,0.9722
+Narendra Modi met Microsoft CEO Satya Nadella in New Delhi.,LOC,New Delhi,0.9994
+Priya Sharma purchased a Samsung phone from Amazon in Bengaluru.,PER,P,0.9993
+Priya Sharma purchased a Samsung phone from Amazon in Bengaluru.,PER,##riya Sharma,0.9318
+Priya Sharma purchased a Samsung phone from Amazon in Bengaluru.,ORG,Samsung,0.9968
+Priya Sharma purchased a Samsung phone from Amazon in Bengaluru.,LOC,Amazon,0.685
+Priya Sharma purchased a Samsung phone from Amazon in Bengaluru.,LOC,Bengaluru,0.9993
+Mukesh Ambani announced a Reliance project in Ahmedabad.,PER,Mu,0.9996
+Mukesh Ambani announced a Reliance project in Ahmedabad.,PER,##kesh Ambani,0.9037
+Mukesh Ambani announced a Reliance project in Ahmedabad.,ORG,Reliance,0.9353
+Mukesh Ambani announced a Reliance project in Ahmedabad.,LOC,Ahmedabad,0.9994

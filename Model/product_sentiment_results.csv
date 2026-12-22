@@ -1,0 +1,21 @@
+Review,True_Sentiment,Predicted_Label,Confidence_Score
+Battery life is superb and delivery was very fast.,POS,POSITIVE,0.9842937588691711
+The camera quality is excellent and pictures look amazing.,POS,POSITIVE,0.984931230545044
+Very comfortable shoes with great quality and perfect fitting.,POS,POSITIVE,0.9779474139213562
+"This laptop is fast, lightweight, and worth every rupee.",POS,POSITIVE,0.9698314070701599
+Amazing sound quality and the headphones are very comfortable.,POS,POSITIVE,0.9838677644729614
+The product arrived safely and the packaging was excellent.,POS,POSITIVE,0.9839730262756348
+Superb smartwatch with useful features and a beautiful design.,POS,POSITIVE,0.9811020493507385
+Excellent product at a reasonable price. I am very satisfied.,POS,POSITIVE,0.9847766160964966
+Stopped working after two days. Complete waste of money.,NEG,NEGATIVE,0.921318531036377
+Battery drains quickly and the phone gets very hot.,NEG,NEGATIVE,0.6791000366210938
+The headphones have poor sound quality and keep disconnecting.,NEG,NEGATIVE,0.9254178404808044
+Received a damaged product with broken packaging.,NEG,NEGATIVE,0.8678359389305115
+The shoes are uncomfortable and the size is completely wrong.,NEG,NEGATIVE,0.9297766089439392
+Very slow laptop with terrible performance. Not recommended.,NEG,NEGATIVE,0.9472578763961792
+The smartwatch screen stopped responding after one week.,NEG,NEGATIVE,0.726718008518219
+Poor quality product and extremely disappointing customer service.,NEG,NEGATIVE,0.9341530799865723
+"The phone is okay, nothing special.",NEU,NEUTRAL,0.5790172219276428
+The product looks good but the battery performance is average.,NEU,NEGATIVE,0.7558614015579224
+"Delivery was on time, but the product quality is just acceptable.",NEU,POSITIVE,0.9208613634109497
+"The headphones work properly, although the sound quality is ordinary.",NEU,POSITIVE,0.6467304229736328
